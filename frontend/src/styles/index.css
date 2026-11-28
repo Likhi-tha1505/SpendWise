@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #0B1020;
+    color: #F1F5F9;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    overflow-x: hidden;
+  }
+
+  /* Custom subtle scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #0B1020;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #28344B;
+    border-radius: 3px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #3a4b6b;
+  }
+}
+
+@layer utilities {
+  .surface-card {
+    background-color: #151E32;
+    border: 1px solid #28344B;
+    border-radius: 0.75rem;
+  }
+
+  .surface-elevated {
+    background-color: #1B2740;
+    border: 1px solid #28344B;
+  }
+
+  .border-fintech {
+    border-color: #28344B;
+  }
+}
